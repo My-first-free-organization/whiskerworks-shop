@@ -1,7 +1,7 @@
 {
   "flags": {
-    "treat-dispenser_enabled": false,
-    "new_checkout": true,
-    "round": 147
+    "water-fountain_enabled": true,
+    "new_checkout": false,
+    "round": 148
   }
 }
