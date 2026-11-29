@@ -1,7 +1,7 @@
 {
   "flags": {
-    "water-fountain_enabled": true,
+    "gps-collar_enabled": false,
     "new_checkout": false,
-    "round": 148
+    "round": 149
   }
 }
