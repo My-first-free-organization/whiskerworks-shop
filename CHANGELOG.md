@@ -1,5 +1,5 @@
 # Changelog
 
-## Sprint 149 (2026-11-29 12:40)
-- GPS collar: reviews service hardening
+## Sprint 150 (2026-11-30 06:27)
+- heated bed: loyalty service hardening
 - Retry policy aligned with platform defaults
