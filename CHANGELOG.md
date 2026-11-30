@@ -1,5 +1,5 @@
 # Changelog
 
-## Sprint 151 (2026-11-30 08:40)
-- window perch: inventory service hardening
+## Sprint 152 (2026-11-30 12:40)
+- grooming brush: notifications service hardening
 - Retry policy aligned with platform defaults
