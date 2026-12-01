@@ -1,5 +1,5 @@
 # Changelog
 
-## Sprint 154 (2026-12-01 12:40)
-- litter box: admin service hardening
+## Sprint 155 (2026-12-01 16:41)
+- cat carrier: recommendations service hardening
 - Retry policy aligned with platform defaults
