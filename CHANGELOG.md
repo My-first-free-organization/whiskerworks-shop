@@ -1,5 +1,5 @@
 # Changelog
 
-## Sprint 152 (2026-11-30 12:40)
-- grooming brush: notifications service hardening
+## Sprint 153 (2026-12-01 06:40)
+- puzzle feeder: auth service hardening
 - Retry policy aligned with platform defaults
