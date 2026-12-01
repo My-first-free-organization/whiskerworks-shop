@@ -1,7 +1,7 @@
 {
   "flags": {
-    "puzzle-feeder_enabled": false,
-    "new_checkout": true,
-    "round": 153
+    "litter-box_enabled": true,
+    "new_checkout": false,
+    "round": 154
   }
 }
