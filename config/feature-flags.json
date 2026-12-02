@@ -1,7 +1,7 @@
 {
   "flags": {
-    "kibble-subscription_enabled": true,
-    "new_checkout": true,
-    "round": 156
+    "dental-chews_enabled": false,
+    "new_checkout": false,
+    "round": 157
   }
 }
