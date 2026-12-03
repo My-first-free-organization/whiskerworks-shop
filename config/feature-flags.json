@@ -1,7 +1,7 @@
 {
   "flags": {
-    "laser-pointer_enabled": true,
+    "catnip_enabled": false,
     "new_checkout": false,
-    "round": 160
+    "round": 161
   }
 }
