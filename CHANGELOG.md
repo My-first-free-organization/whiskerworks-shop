@@ -1,5 +1,5 @@
 # Changelog
 
-## Sprint 159 (2026-12-03 12:40)
-- smart feeder: search service hardening
+## Sprint 160 (2026-12-03 16:40)
+- laser pointer: payments service hardening
 - Retry policy aligned with platform defaults
