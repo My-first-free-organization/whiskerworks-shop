@@ -1,7 +1,7 @@
 {
   "flags": {
-    "catnip_enabled": false,
-    "new_checkout": false,
-    "round": 161
+    "scratching-post_enabled": true,
+    "new_checkout": true,
+    "round": 162
   }
 }
