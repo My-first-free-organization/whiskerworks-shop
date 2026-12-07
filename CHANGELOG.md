@@ -1,5 +1,5 @@
 # Changelog
 
-## Sprint 168 (2026-12-07 08:40)
-- water fountain: recommendations service hardening
+## Sprint 169 (2026-12-07 12:40)
+- GPS collar: checkout service hardening
 - Retry policy aligned with platform defaults
