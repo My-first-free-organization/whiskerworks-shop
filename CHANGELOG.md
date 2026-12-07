@@ -1,5 +1,5 @@
 # Changelog
 
-## Sprint 167 (2026-12-07 06:25)
-- treat dispenser: admin service hardening
+## Sprint 168 (2026-12-07 08:40)
+- water fountain: recommendations service hardening
 - Retry policy aligned with platform defaults
