@@ -1,5 +1,5 @@
 # Changelog
 
-## Sprint 166 (2026-12-05 16:40)
-- mouse toy: auth service hardening
+## Sprint 167 (2026-12-07 06:25)
+- treat dispenser: admin service hardening
 - Retry policy aligned with platform defaults
