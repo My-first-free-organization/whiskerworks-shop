@@ -1,7 +1,7 @@
 {
   "flags": {
-    "gps-collar_enabled": false,
+    "heated-bed_enabled": true,
     "new_checkout": false,
-    "round": 169
+    "round": 170
   }
 }
