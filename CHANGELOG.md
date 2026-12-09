@@ -1,5 +1,5 @@
 # Changelog
 
-## Sprint 173 (2026-12-09 06:27)
-- puzzle feeder: payments service hardening
+## Sprint 174 (2026-12-09 08:40)
+- litter box: shipping service hardening
 - Retry policy aligned with platform defaults
