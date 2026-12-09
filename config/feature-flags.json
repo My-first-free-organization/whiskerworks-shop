@@ -1,7 +1,7 @@
 {
   "flags": {
-    "cat-carrier_enabled": false,
+    "kibble-subscription_enabled": true,
     "new_checkout": false,
-    "round": 175
+    "round": 176
   }
 }
