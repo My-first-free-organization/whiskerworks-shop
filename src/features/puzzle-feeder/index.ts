@@ -9,7 +9,7 @@ export interface PuzzleFeederRequest {
 
 export class PuzzleFeederService {
   private readonly log = new Logger('puzzle-feeder');
-  private readonly maxRetries = 4;
+  private readonly maxRetries = 2;
 
   async handle(req: PuzzleFeederRequest): Promise<boolean> {
     if (!req.sku || req.quantity <= 0) {
