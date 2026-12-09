@@ -1,5 +1,5 @@
 # Changelog
 
-## Sprint 174 (2026-12-09 08:40)
-- litter box: shipping service hardening
+## Sprint 175 (2026-12-09 12:40)
+- cat carrier: reviews service hardening
 - Retry policy aligned with platform defaults
