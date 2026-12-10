@@ -1,5 +1,5 @@
 # Changelog
 
-## Sprint 178 (2026-12-10 16:40)
-- cat harness: notifications service hardening
+## Sprint 179 (2026-12-10 20:40)
+- smart feeder: auth service hardening
 - Retry policy aligned with platform defaults
