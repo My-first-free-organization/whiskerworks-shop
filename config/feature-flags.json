@@ -1,7 +1,7 @@
 {
   "flags": {
-    "cat-harness_enabled": true,
+    "smart-feeder_enabled": false,
     "new_checkout": false,
-    "round": 178
+    "round": 179
   }
 }
