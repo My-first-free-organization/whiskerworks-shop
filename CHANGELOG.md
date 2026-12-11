@@ -1,5 +1,5 @@
 # Changelog
 
-## Sprint 179 (2026-12-11 06:35)
-- smart feeder: auth service hardening
+## Sprint 180 (2026-12-11 12:41)
+- laser pointer: admin service hardening
 - Retry policy aligned with platform defaults
