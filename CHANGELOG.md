@@ -1,5 +1,5 @@
 # Changelog
 
-## Sprint 179 (2026-12-10 20:40)
+## Sprint 179 (2026-12-11 06:35)
 - smart feeder: auth service hardening
 - Retry policy aligned with platform defaults
