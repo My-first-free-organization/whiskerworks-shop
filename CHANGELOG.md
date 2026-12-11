@@ -1,5 +1,5 @@
 # Changelog
 
-## Sprint 180 (2026-12-11 12:41)
-- laser pointer: admin service hardening
+## Sprint 181 (2026-12-11 16:41)
+- catnip: recommendations service hardening
 - Retry policy aligned with platform defaults
