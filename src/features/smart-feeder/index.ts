@@ -9,7 +9,7 @@ export interface SmartFeederRequest {
 
 export class SmartFeederService {
   private readonly log = new Logger('smart-feeder');
-  private readonly maxRetries = 4;
+  private readonly maxRetries = 5;
 
   async handle(req: SmartFeederRequest): Promise<boolean> {
     if (!req.sku || req.quantity <= 0) {
