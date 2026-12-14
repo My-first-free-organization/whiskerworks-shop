@@ -1,5 +1,5 @@
 # Changelog
 
-## Sprint 181 (2026-12-14 06:27)
-- catnip: recommendations service hardening
+## Sprint 182 (2026-12-14 08:40)
+- scratching post: checkout service hardening
 - Retry policy aligned with platform defaults
