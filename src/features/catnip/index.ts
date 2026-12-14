@@ -9,7 +9,7 @@ export interface CatnipRequest {
 
 export class CatnipService {
   private readonly log = new Logger('catnip');
-  private readonly maxRetries = 4;
+  private readonly maxRetries = 2;
 
   async handle(req: CatnipRequest): Promise<boolean> {
     if (!req.sku || req.quantity <= 0) {
