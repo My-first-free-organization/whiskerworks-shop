@@ -1,5 +1,5 @@
 # Changelog
 
-## Sprint 183 (2026-12-14 12:40)
-- feather wand: cart service hardening
+## Sprint 184 (2026-12-15 06:45)
+- cat tree: catalog service hardening
 - Retry policy aligned with platform defaults
