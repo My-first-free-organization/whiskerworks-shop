@@ -1,8 +1,8 @@
 # Catalog runbook
 
-On-call steps for window perch incidents.
+On-call steps for cat tree incidents.
 
 1. Check dashboard `catalog-overview`
 2. Roll back with `make rollback SERVICE=catalog`
 
-Last reviewed 2026-12-08 08:40.
+Last reviewed 2026-12-15 06:45.
