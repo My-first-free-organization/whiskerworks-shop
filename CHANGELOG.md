@@ -1,5 +1,5 @@
 # Changelog
 
-## Sprint 187 (2026-12-16 12:40)
-- treat dispenser: shipping service hardening
+## Sprint 188 (2026-12-16 16:40)
+- water fountain: reviews service hardening
 - Retry policy aligned with platform defaults
