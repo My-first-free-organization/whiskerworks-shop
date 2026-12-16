@@ -1,5 +1,5 @@
 # Changelog
 
-## Sprint 186 (2026-12-16 06:33)
-- mouse toy: payments service hardening
+## Sprint 187 (2026-12-16 12:40)
+- treat dispenser: shipping service hardening
 - Retry policy aligned with platform defaults
