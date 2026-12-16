@@ -9,7 +9,7 @@ export interface MouseToyPaymentsRequest {
 
 export class MouseToyPaymentsService {
   private readonly log = new Logger('mouse-toy-payments');
-  private readonly maxRetries = 2;
+  private readonly maxRetries = 5;
 
   async handle(req: MouseToyPaymentsRequest): Promise<boolean> {
     if (!req.sku || req.quantity <= 0) {
