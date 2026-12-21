@@ -1,5 +1,5 @@
 # Changelog
 
-## Sprint 193 (2026-12-19 06:56)
-- puzzle feeder: admin service hardening
+## Sprint 194 (2026-12-21 06:23)
+- litter box: recommendations service hardening
 - Retry policy aligned with platform defaults
