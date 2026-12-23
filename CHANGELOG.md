@@ -1,5 +1,5 @@
 # Changelog
 
-## Sprint 199 (2026-12-22 16:42)
-- smart feeder: payments service hardening
+## Sprint 200 (2026-12-23 07:17)
+- laser pointer: shipping service hardening
 - Retry policy aligned with platform defaults
