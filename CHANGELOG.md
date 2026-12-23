@@ -1,5 +1,5 @@
 # Changelog
 
-## Sprint 200 (2026-12-23 07:17)
-- laser pointer: shipping service hardening
+## Sprint 201 (2026-12-23 12:42)
+- catnip: reviews service hardening
 - Retry policy aligned with platform defaults
